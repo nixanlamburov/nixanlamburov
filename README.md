@@ -33,6 +33,12 @@ A common **100-point legal review of 19 completed runs** across cloud, local and
 
 **[Explore the interactive benchmark](https://nixanlamburov.github.io/bulgarian-law-case-benchmark/)** &nbsp; · &nbsp; [View the repository and downloads](https://github.com/nixanlamburov/bulgarian-law-case-benchmark)
 
+### DGX Spark benchmark reliability
+
+An engineering case study of a four-node DGX Spark cluster: removing custom telemetry and mandatory observer dependencies restored final delivery in the recorded benchmark run. Includes a three-attempt timeline, 87/87 completed relay requests, source provenance and the limits of the hardware diagnosis.
+
+**[Read the incident case study](https://nixanlamburov.github.io/dgx-spark-benchmark-reliability/)** &nbsp; · &nbsp; [Inspect the report and evidence](https://github.com/nixanlamburov/dgx-spark-benchmark-reliability)
+
 ### DGX Spark deployment notes
 
 A public engineering reference for deploying GLM 5.3 Full across four NVIDIA DGX Spark systems.
